@@ -9,7 +9,7 @@ layout: default
   <div class="home-hero-copy">
     <p class="hero-kicker">Data Science · Machine Learning · Baseball Analytics</p>
     <p>
-      Welcome to my personal website! I currently work for the Pittsburgh Pirates as a junior data scientist while also pursuing my Masters of Information and Data Science at UC Berkeley. I earned my Bachelor's of Science in Data Science from the University of Rochester in December 2024.
+      Welcome to my personal website! I currently work for the Pittsburgh Pirates as a data scientist. I earned my Master of Information and Data Science from UC Berkeley in August 2026 and my Bachelor of Science in Data Science from the University of Rochester in December 2024.
     </p>
     <p>
       In the past, I've worked in data and engineering roles with the Los Angeles Dodgers, Optum, and ShotQuality. My work focuses on applied machine learning and supporting data-driven decisions, with a particular emphasis in baseball.
