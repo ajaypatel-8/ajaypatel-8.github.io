@@ -11,7 +11,7 @@ layout: default
     <p class="hero-kicker">Data Scientist, Research &amp; Development · Pittsburgh Pirates</p>
     <h1>Ajay Patel</h1>
     <p>
-      At the Pirates, I build statistical models and research to inform front-office decisions, game strategy, and player acquisition in professional baseball. I love getting to break down my work and challenge its standing with others, and in that same vein, I'm always open to new connections and opportunities. 
+      At the Pirates, I build statistical models and research to inform front-office decisions, game strategy, and player acquisition in professional baseball. I love getting to break down my work and challenge its standing with others, and in that same vein, I'm always open to new connections and opportunities!
     </p>
     <div class="hero-actions">
       <a class="hero-btn hero-btn-primary" href="#featured-work">Selected work</a>
@@ -35,7 +35,7 @@ layout: default
     <li>
       <p class="timeline-date">Mar 2025–Oct 2026</p>
       <h3>Pittsburgh Pirates</h3>
-      <p>Junior Data Scientist</p>
+      <p>Junior Data Scientist, Research &amp; Development</p>
     </li>
     <li>
       <p class="timeline-date">Aug 2026</p>
