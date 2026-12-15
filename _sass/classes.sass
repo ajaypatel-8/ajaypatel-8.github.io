@@ -169,6 +169,25 @@ a:hover .icon
   display: flex
   justify-content: center
 
+.about-intro
+  display: grid
+  grid-template-columns: 180px minmax(0, 1fr)
+  align-items: start
+  gap: 1.8rem
+  max-width: 72rem
+  margin: 0 auto
+
+.about-photo
+  width: 180px
+  height: 180px
+
+@media (max-width: 42em)
+  .about-intro
+    grid-template-columns: 1fr
+
+  .about-photo
+    margin: 0 auto
+
 .profile-photo
   width: 220px
   height: 220px
@@ -190,6 +209,147 @@ a:hover .icon
 
 .home-hero-copy p
   text-align: left
+
+.home-hero-copy h1
+  margin: 0 0 .45rem
+  font-size: 1.9em
+  line-height: 1.2
+
+.home-hero-copy .experience-line
+  color: var(--theme-muted)
+  font-size: .94em
+
+.home-main
+  flex-grow: 1
+  display: flex
+  flex-direction: column
+
+.home-main + footer
+  background: var(--theme-bg)
+  border-top: 1px solid var(--theme-border)
+  box-shadow: none
+
+.career-path
+  margin: 1.8rem .45rem 0
+
+.career-path-heading
+  display: flex
+  justify-content: space-between
+  align-items: baseline
+  gap: 1rem
+  margin-bottom: .8rem
+
+.career-path-heading h2
+  margin: 0
+
+.timeline-scroll-hint
+  color: var(--theme-muted)
+  font-size: .82em
+  margin: 0
+
+.career-timeline-viewport
+  overflow-x: auto
+  overscroll-behavior-x: contain
+  padding-bottom: .65rem
+  scroll-snap-type: x proximity
+  scrollbar-color: var(--theme-border) transparent
+  scrollbar-width: thin
+
+.career-timeline-viewport:focus-visible
+  outline: 2px solid var(--theme-link)
+  outline-offset: 3px
+  border-radius: 4px
+
+.career-timeline
+  display: flex
+  gap: .7rem
+  list-style: none
+  margin: 0
+  padding: 0
+  position: relative
+
+.career-timeline li
+  flex: 0 0 calc((100% - 2.8rem) / 5)
+  margin: 0
+  min-width: 0
+  padding-top: 1.15rem
+  position: relative
+  scroll-snap-align: start
+
+.career-timeline li::after
+  background: var(--theme-border)
+  content: ""
+  height: 2px
+  left: .7rem
+  position: absolute
+  top: .4rem
+  width: calc(100% + .7rem)
+  z-index: 0
+
+.career-timeline li:last-child::after
+  display: none
+
+.career-timeline li::before
+  background: var(--theme-link)
+  border: 3px solid var(--theme-bg)
+  border-radius: 50%
+  content: ""
+  height: .7rem
+  left: 0
+  position: absolute
+  top: 0
+  width: .7rem
+  z-index: 1
+
+.career-timeline p
+  font-size: .84em
+  line-height: 1.4
+  margin: 0
+  text-align: left
+
+.career-timeline .timeline-date
+  color: var(--theme-accent-2)
+  font-weight: 700
+
+.career-timeline h3
+  font-size: .98em
+  line-height: 1.25
+  margin: .35rem 0 .25rem
+
+@media (max-width: 70em)
+  .timeline-scroll-hint
+    display: none
+
+  .career-timeline-viewport
+    overflow: visible
+    padding-bottom: 0
+
+  .career-timeline
+    display: grid
+    grid-template-columns: 1fr
+    gap: 0
+    padding-left: 1.25rem
+
+  .career-timeline::before
+    background: var(--theme-border)
+    content: ""
+    left: .35rem
+    position: absolute
+    top: .35rem
+    bottom: .5rem
+    width: 2px
+    height: auto
+
+  .career-timeline li
+    flex: initial
+    padding: 0 0 1rem
+
+  .career-timeline li::after
+    display: none
+
+  .career-timeline li::before
+    left: -1.25rem
+    top: .15rem
 
 .hero-actions
   display: flex
@@ -219,42 +379,12 @@ a:hover .icon
 .hero-btn-secondary
   border-color: var(--theme-border)
 
-.home-highlights
-  margin-top: 1.35rem
-  display: grid
-  gap: .85rem
-  grid-template-columns: repeat(3, minmax(0, 1fr))
-  margin-left: .45rem
-  margin-right: .45rem
-
-@media (max-width: 52em)
-  .home-highlights
-    grid-template-columns: 1fr
-
-.highlight-card
-  border: 1px solid var(--theme-border)
-  border-radius: 10px
-  padding: .9rem 1rem
-  background: color-mix(in srgb, var(--theme-surface) 95%, transparent)
-  transition: .2s transform, .2s border-color
-
-.highlight-card:hover
-  transform: translateY(-2px)
-  border-color: var(--theme-link)
-
-.highlight-card h3
-  margin: 0 0 .3rem
-  font-size: 1.03em
-  color: var(--theme-accent-2)
-
-.highlight-card p
-  margin: 0
-  text-align: left
-
 .home-recent
-  margin-top: 1.8rem
+  margin-top: auto
   margin-left: .45rem
   margin-right: .45rem
+  padding-top: 1.8rem
+  scroll-margin-top: 1rem
 
 .section-head
   display: flex
