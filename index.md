@@ -11,19 +11,15 @@ layout: default
     <p class="hero-kicker">Data Scientist, Research &amp; Development · Pittsburgh Pirates</p>
     <h1>Ajay Patel</h1>
     <p>
-      At the Pirates, I build statistical models and research to inform front-office decisions, game strategy, and player acquisition in professional baseball. I love getting to break down my work and challenge its standing with others, and in that same vein, I'm always open to new connections and opportunities!
+      At the Pittsburgh Pirates, I build statistical models and conduct research that supports front-office decisions, game strategy, and player acquisition. Would love to talk and am always open to new opportunities!
     </p>
-    <div class="hero-actions">
-      <a class="hero-btn hero-btn-primary" href="#featured-work">Selected work</a>
-      <a class="hero-btn hero-btn-secondary" href="/resume/">Resume</a>
-    </div>
   </div>
 </section>
 
 <section class="career-path" aria-label="Career and education timeline">
   <div class="career-path-heading">
     <h2>Career &amp; Education</h2>
-    <p class="timeline-scroll-hint">Scroll for more! →</p>
+    <p class="timeline-scroll-hint">Scroll For More! →</p>
   </div>
   <div class="career-timeline-viewport" role="region" aria-label="Career timeline, newest to oldest" tabindex="0">
   <ol class="career-timeline">
@@ -72,7 +68,7 @@ layout: default
   {% assign featured_yac = site.posts | where_exp: "item", "item.path == '_posts/2024-01-06-bdb.md'" | first %}
   <div class="section-head">
     <h2>Selected Work</h2>
-    <a href="/blog/">Browse all projects</a>
+    <a href="/blog/">Browse All Projects</a>
   </div>
   <div class="recent-grid">
     <article class="recent-card">

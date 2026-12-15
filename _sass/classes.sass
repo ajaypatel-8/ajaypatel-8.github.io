@@ -157,8 +157,6 @@ a:hover .icon
   border-radius: 12px
   background: linear-gradient(180deg, color-mix(in srgb, var(--theme-surface) 92%, transparent), transparent)
   animation: rise-in .35s ease-out
-  margin-left: .45rem
-  margin-right: .45rem
 
 @media (max-width: 42em)
   .home-hero
@@ -223,6 +221,7 @@ a:hover .icon
   flex-grow: 1
   display: flex
   flex-direction: column
+  padding-inline: clamp(.75rem, 2vw, 1.5rem)
 
 .home-main + footer
   background: var(--theme-bg)
@@ -230,7 +229,7 @@ a:hover .icon
   box-shadow: none
 
 .career-path
-  margin: 1.8rem .45rem 0
+  margin: 1.8rem 0 0
 
 .career-path-heading
   display: flex
@@ -241,6 +240,7 @@ a:hover .icon
 
 .career-path-heading h2
   margin: 0
+  font-size: 1.25em
 
 .timeline-scroll-hint
   color: var(--theme-muted)
@@ -302,7 +302,7 @@ a:hover .icon
   z-index: 1
 
 .career-timeline p
-  font-size: .84em
+  font-size: .78em
   line-height: 1.4
   margin: 0
   text-align: left
@@ -312,7 +312,7 @@ a:hover .icon
   font-weight: 700
 
 .career-timeline h3
-  font-size: .98em
+  font-size: .9em
   line-height: 1.25
   margin: .35rem 0 .25rem
 
@@ -381,8 +381,6 @@ a:hover .icon
 
 .home-recent
   margin-top: auto
-  margin-left: .45rem
-  margin-right: .45rem
   padding-top: 1.8rem
   scroll-margin-top: 1rem
 
